@@ -25,10 +25,10 @@
 |tk|tk|tk|
 
 ## Office Hours
-|Feb 26|Mar 12|Mar 26|
-|:---|:---|:---|
-||||
-
-|Apr 16|Apr 30|May 14|
-|:---|:---|:---|
-||||
+These Mondays, 5-7pm:
+1. Feb 26
+2. Mar 12
+3. Mar 26
+4. Apr 16
+5. Apr 30
+6. May 14
