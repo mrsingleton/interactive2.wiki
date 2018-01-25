@@ -1,3 +1,5 @@
+This class meets 4 to 7:50 pm each Tuesday from Jan 30 to May 22. Please note the following details and exceptions
+
 ## No Class
 |Feb 20|Apr 3|
 |:--|:--|
