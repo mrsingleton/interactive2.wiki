@@ -1,7 +1,7 @@
 ## No Class
+|Feb 20|Apr 3|
 |:--|:--|
-|Feb 20|President's Day|
-|Apr 3|Spring Break|
+|President's Day|Spring Break|
 
 ## Class Meetings
 |Jan 30|Feb 6|Feb 13|
@@ -25,6 +25,9 @@
 |tk|tk|tk|
 
 ## Office Hours
-|:---|:---|:---|
 |Feb 26|Mar 12|Mar 26|
+|:---|:---|:---|
+||||
 |Apr 16|Apr 30|May 14|
+|:---|:---|:---|
+||||
