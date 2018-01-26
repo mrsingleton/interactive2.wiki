@@ -1,24 +1,23 @@
 This class meets 4 pm to 7:50 pm each Tuesday from Jan 30 until May 22, 2018. Please note the following details:
 
 ## No Class
-Feb 20
-President's Day
 
-Apr 3
-Spring Break
+|Feb 20|Apr 3|
+|:--|:--|
+|President's Day|Spring Break|
 
 ## Regular Meetings
 |Week|Date|
 |:--|:--|
-|01|Jan 30|
-|02|Feb 6|
-|03|Feb 13|
-|04|Feb 27|
-|05|Mar 6|
-|06|Mar 13|
-|07|Mar 20|
-|08|Mar 27|
-|09|Apr 10|
+|1|Jan 30|
+|2|Feb 6|
+|3|Feb 13|
+|4|Feb 27|
+|5|Mar 6|
+|6|Mar 13|
+|7|Mar 20|
+|8|Mar 27|
+|9|Apr 10|
 |10|Apr 17|
 |11|Apr 24|
 |12|May 1|
