@@ -8,7 +8,7 @@ This class meets 4 pm to 7:50 pm each Tuesday from Jan 30 until May 22, 2018. Pl
 ## Regular Meetings
 |Jan 30|Feb 6|Feb 13|
 |:---|:---|:---|
-|Welcome, Syllabus review/logistics, What makes an effective Interactive?, Student presentations, Prep for next week, Mobile-first HTML/CSS|Research, Pitches, Workflow tools, Storytelling with Annotated Images, HTML/CSS Review & Mobile, First|Intro to jQuery, Version control with Git & Github|
+|Welcome, Syllabus review & logistics, What makes an effective Interactive?, Student presentations, Prep for next week, Mobile-first HTML/CSS|Research, Pitches, Workflow tools, Storytelling with Annotated Images, HTML/CSS Review & Mobile, First|Intro to jQuery, Version control with Git & Github|
 
 |Feb 27|Mar 6|Mar 13|
 |:---|:---|:---|
