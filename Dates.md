@@ -3,29 +3,36 @@ This class meets 4 pm to 7:50 pm each Tuesday from Jan 30 until May 22, 2018. Pl
 ## Schedule
 |Week|Date|Notes|
 |:--|:--|:--|
-|1|Jan 30|First day|
-|2|Feb 6||
-|3|Feb 13||
-|-|_Feb 20_|_President's Day (no class)_|
-|-|_Feb 26_|_Office hours, 5-7pm_|
-|4|Feb 27||
-|5|Mar 6||
-|-|_Mar 12_|_Office hours, 5-7pm_|
-|6|Mar 13||
-|7|Mar 20||
-|-|_Mar 26_|_Office hours, 5-7pm_|
-|8|Mar 27||
-|-|_Apr 3_|_Spring Break (no class)_|
-|9|Apr 10||
-|-|_Apr 16_|_Office hours, 5-7pm_|
-|10|Apr 17||
-|11|Apr 24||
-|-|_Apr 30_|_Office hours, 5-7pm_|
-|12|May 1||
-|13|May 8||
-|-|_May 14_|_Office hours, 5-7pm_|
-|14|May 15||
-|15|May 22|Last day|
+|1|Tue Jan 30|First day|
+|2|Tue Feb 6||
+|3|Tue Feb 13||
+|-|__Mon Feb 19__|__FOIL Request, due by 5pm__|
+|-|_Tue Feb 20_|_President's Day (no class)_|
+|-|_Mon Feb 26_|_Office hours, 5-7pm_|
+|4|Tue Feb 27||
+|5|Tue Mar 6||
+|-|__Fri Mar 9__|__Interactive Images, due by 5pm__|
+|-|_Mon Mar 12_|_Office hours, 5-7pm_|
+|6|Tue Mar 13||
+|7|Tue Mar 20||
+|-|_Mon Mar 26_|_Office hours, 5-7pm_|
+|8|Tue Mar 27||
+|-|__Fri Mar 30__|__Interactive Filters, due by 5pm__|
+|-|_Tue Apr 3_|_Spring Break (no class)_|
+|9|Tue Apr 10||
+|-|__Fri Apr 13__|__Interactive calculator, due by 5pm__|
+|-|_Mon Apr 16_|_Office hours, 5-7pm_|
+|10|Tue Apr 17||
+|-|__Mon Apr 23__|__Background Dossier (person), due by 5pm__|
+|11|Tue Apr 24||
+|-|_Mon Apr 30_|_Office hours, 5-7pm_|
+|12|Tue May 1||
+|-|__Mon May 7__|__Background Dossier (business, nonprofit), due by 5pm__|
+|13|Tue May 8||
+|-|_Mon May 14_|_Office hours, 5-7pm_|
+|14|Tue May 15||
+|-|__Fri May 18__|__Final Project, due by 5pm__|
+|15|Tue May 22|Last day|
 
 ## Due Dates
 |Feb|Mar|Apr|May|
