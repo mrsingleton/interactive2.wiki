@@ -1,6 +1,6 @@
-This class meets 4 pm to 7:50 pm each Tuesday from Jan 30 until May 22, 2018. Please note the following details:
+This class meets 4 pm to 7:50 pm each Tuesday from Jan 30 until May 22, 2018.  
+Please note the following details:
 
-## Schedule
 |Week|Date|Notes|
 |:--|:--|:--|
 |1|Tue Jan 30|First day|
@@ -33,17 +33,3 @@ This class meets 4 pm to 7:50 pm each Tuesday from Jan 30 until May 22, 2018. Pl
 |14|Tue May 15||
 |-|__Fri May 18__|__Final Project, due by 5pm__|
 |15|Tue May 22|Last day|
-
-## Due Dates
-|Feb|Mar|Apr|May|
-|:---|:---|:---|:--|
-|Assignment 1|Assignment 2|Assignment 3|Assignment 4|
-
-## Office Hours
-These Mondays, 5-7pm:
-1. Feb 26
-2. Mar 12
-3. Mar 26
-4. Apr 16
-5. Apr 30
-6. May 14
